@@ -157,15 +157,15 @@ redirect_from:
 <div class="paper-list">
   <div class="paper-item">
     <!-- 图片部分 -->
-      <img src="/assets/images/HM and EM data analysis chart1.png" 
+      <img src="/assets/images/TVCG2026.png" 
            alt="A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups"
            style="width: 160px; height: 120px; margin-right: 20px;"
            >
     <!-- 文章内容部分 -->
     <div class="paper-content">
-      <h3 class="paper-title">MERD-360VR: A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups</h3>
+      <h3 class="paper-title">Data-Driven Control of Insect Flapping Flight Via Deep Reinforcement Learning</h3>
       <p class="paper-authors">
-        <strong>Tingsong Lu, Qiang Chen*</strong>, Yuming Fang*, Xiaogang Jin, and Zhigang Deng. Data-Driven Control of Insect Flapping Flight Via Deep Reinforcement Learning[J]. IEEE transactions on visualization and computer graphics. 2026,3.
+        <strong>Tingsong Lu, Qiang Chen*</strong>, Yuming Fang*, Xiaogang Jin, and Zhigang Deng. IEEE transactions on visualization and computer graphics. 2026,3.
       </p>
       <a href="/assets/paper/Manuscript-TVCG-2025-11-1186.pdf" 
          class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
@@ -186,10 +186,12 @@ redirect_from:
     <div class="paper-content">
       <h3 class="paper-title">SinMDGan: A Hybrid Deep Learning Framework for Single Motion Synthesis Using Diffusion-GAN Models</h3>
       <p class="paper-authors">
-        <strong>Qiang Chen</strong>, Binsong Zuo, Tingsong Lu, Yuming Fang, Xiaolu Mu, Chao Cai, Xiaogang Jin. SinMDGan: A Hybrid Deep Learning Framework for Single Motion Synthesis Using Diffusion‐GAN Models[J]. Computer Animation and Virtual Worlds, 2026, 37(1): e70091.
+        <strong>Qiang Chen</strong>, Binsong Zuo, Tingsong Lu, Yuming Fang, Xiaolu Mu, Chao Cai, Xiaogang Jin. Computer Animation and Virtual Worlds, 2026, 37(1): e70091.
       </p>
       <a href="https://onlinelibrary.wiley.com/doi/10.1002/cav.70091" 
-         class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>       
+         class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>  
+      <a href="https://youtu.be/QNZo3K1suok" 
+         class="paper-link" target="_blank" rel="noopener noreferrer">[Video]</a>  
     </div>
   </div>
 </div>
@@ -205,7 +207,7 @@ redirect_from:
     <div class="paper-content">
       <h3 class="paper-title">MERD-360VR: A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups</h3>
       <p class="paper-authors">
-        <strong>Qiang Chen</strong>, Shikun Zhou, Yuming Fang, Dan Luo, and Tingsong Lu. 2025. MERD-360VR: A Multimodal Emotional Response Dataset from 360° VRVideos Across Different Age Groups. In Proceedings of the 27th International  Conference on Multimodal Interaction (ICMI ’25), October 13–17, 2025, Canberra, ACT, Australia. ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/3716553.3750777.
+        <strong>Qiang Chen</strong>, Shikun Zhou, Yuming Fang, Dan Luo, and Tingsong Lu. 2025. In Proceedings of the 27th International  Conference on Multimodal Interaction (ICMI ’25), October 13–17, 2025, Canberra, ACT, Australia. ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/3716553.3750777.
       </p>
       <a href="/assets/paper/MERD-360VR_ICMI2025.pdf" 
          class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
