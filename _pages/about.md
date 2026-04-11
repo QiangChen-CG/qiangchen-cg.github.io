@@ -165,7 +165,7 @@ redirect_from:
     <div class="paper-content">
       <h3 class="paper-title">Data-Driven Control of Insect Flapping Flight Via Deep Reinforcement Learning</h3>
       <p class="paper-authors">
-        <strong>Tingsong Lu, Qiang Chen*</strong>, Yuming Fang*, Xiaogang Jin, and Zhigang Deng. IEEE transactions on visualization and computer graphics. 2026,3.
+        Tingsong Lu, <strong>Qiang Chen*</strong>, Yuming Fang*, Xiaogang Jin, and Zhigang Deng. IEEE transactions on visualization and computer graphics. 2026,3.
       </p>
       <a href="/assets/paper/Manuscript-TVCG-2025-11-1186.pdf" 
          class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
