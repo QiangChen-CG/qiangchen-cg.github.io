@@ -152,7 +152,28 @@ redirect_from:
 -->
 
 <section id="Publications">
-<h1>Publications</h1>
+<h1>Selected Publications</h1>
+
+<div class="paper-list">
+  <div class="paper-item">
+    <!-- 图片部分 -->
+      <img src="/assets/images/HM and EM data analysis chart1.png" 
+           alt="A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups"
+           style="width: 160px; height: 120px; margin-right: 20px;"
+           >
+    <!-- 文章内容部分 -->
+    <div class="paper-content">
+      <h3 class="paper-title">MERD-360VR: A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups</h3>
+      <p class="paper-authors">
+        <strong>Tingsong Lu, Qiang Chen*</strong>, Yuming Fang*, Xiaogang Jin, and Zhigang Deng. Data-Driven Control of Insect Flapping Flight Via Deep Reinforcement Learning[J]. IEEE transactions on visualization and computer graphics. 2026,3.
+      </p>
+      <a href="/assets/paper/Manuscript-TVCG-2025-11-1186.pdf" 
+         class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
+      <a href="https://youtu.be/fUqAPAapjOM" 
+         class="paper-link" target="_blank" rel="noopener noreferrer">[Video]</a>        
+    </div>
+  </div>
+</div>
 
 <div class="paper-list">
   <div class="paper-item">
