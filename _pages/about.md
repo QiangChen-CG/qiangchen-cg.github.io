@@ -207,7 +207,7 @@ redirect_from:
     <div class="paper-content">
       <h3 class="paper-title">MERD-360VR: A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups</h3>
       <p class="paper-authors">
-        <strong>Qiang Chen</strong>, Shikun Zhou, Yuming Fang, Dan Luo, and Tingsong Lu. 2025. In Proceedings of the 27th International  Conference on Multimodal Interaction (ICMI ’25), October 13–17, 2025, Canberra, ACT, Australia. ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/3716553.3750777.
+        <strong>Qiang Chen</strong>, Shikun Zhou, Yuming Fang, Dan Luo, and Tingsong Lu. 2025. In Proceedings of the 27th International  Conference on Multimodal Interaction (ICMI ’25), October 13–17, 2025, Canberra, ACT, Australia. ACM, New York, NY, USA, 10 pages. 
       </p>
       <a href="/assets/paper/MERD-360VR_ICMI2025.pdf" 
          class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
