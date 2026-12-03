@@ -167,7 +167,12 @@ redirect_from:
       <p class="paper-authors">
         <strong>Qiang Chen</strong>, Jiajun Chen, Yuming Fang*, Tingsong Lu, Shikun Zhou, Xiaogang Jin, and Zhigang Deng*. IEEE VR 2026, 12.
       </p>
-          
+      <!--  
+      <a href="/assets/paper/" 
+         class="paper-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
+      <a href=" " 
+         class="paper-link" target="_blank" rel="noopener noreferrer">[Video]</a>   
+      -->
     </div>
   </div>
 </div>
