@@ -157,6 +157,24 @@ redirect_from:
 <div class="paper-list">
   <div class="paper-item">
     <!-- 图片部分 -->
+      <img src="/assets/images/3DfaceMorp.png" 
+           alt="From 2D to VR: How Facial Self-Similarity Influences Trust in 3D Social Encounters"
+           style="width: 160px; height: 120px; margin-right: 20px;"
+           >
+    <!-- 文章内容部分 -->
+    <div class="paper-content">
+      <h3 class="paper-title">From 2D to VR: How Facial Self-Similarity Influences Trust in 3D Social Encounters</h3>
+      <p class="paper-authors">
+        <strong>Qiang Chen</strong>, Jiajun Chen, Yuming Fang*,Tingsong Lu, Shikun Zhou, Xiaogang Jin, and Zhigang Deng*. IEEE VR 2026, 12.
+      </p>
+          
+    </div>
+  </div>
+</div>
+
+<div class="paper-list">
+  <div class="paper-item">
+    <!-- 图片部分 -->
       <img src="/assets/images/TVCG2026.png" 
            alt="A Multimodal Emotional Response Dataset from 360° VR Videos Across Different Age Groups"
            style="width: 160px; height: 120px; margin-right: 20px;"
