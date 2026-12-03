@@ -165,7 +165,7 @@ redirect_from:
     <div class="paper-content">
       <h3 class="paper-title">From 2D to VR: How Facial Self-Similarity Influences Trust in 3D Social Encounters</h3>
       <p class="paper-authors">
-        <strong>Qiang Chen</strong>, Jiajun Chen, Yuming Fang*,Tingsong Lu, Shikun Zhou, Xiaogang Jin, and Zhigang Deng*. IEEE VR 2026, 12.
+        <strong>Qiang Chen</strong>, Jiajun Chen, Yuming Fang*, Tingsong Lu, Shikun Zhou, Xiaogang Jin, and Zhigang Deng*. IEEE VR 2026, 12.
       </p>
           
     </div>
