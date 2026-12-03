@@ -46,11 +46,14 @@ redirect_from:
   <h1>Group Members</h1>
   <p>PhD Students:</p>
   <ul>
+    <li><strong>Wenxu Guo (2026, Ph.D.)</strong></li>
     <li><strong>Yixuan Zha (2025, Ph.D.)</strong></li>
     <li><strong>Tingsong Lu (2023, Ph.D., Co-supervised)</strong></li>
   </ul>
   <p>Master Students:</p>
   <ul>
+    <li><strong>Xiaoqiang Yu (2026, Master)</strong></li>
+    <li><strong>Yaorang He (2026, Master)</strong></li>
     <li><strong>Fangyun Xu (2025, Master)</strong></li>
     <li><strong>Guangchen Xu (2025, Master)</strong></li>
     <li><strong>Shuhua Xu (2025, Master)</strong></li>
