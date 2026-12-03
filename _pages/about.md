@@ -34,10 +34,10 @@ redirect_from:
   <p>There are multiple open research positions in my Lab.</p>
   <p>Topics of interest include:</p>
   <ul>
-    <li><strong>3D Generative Models</strong></li>
-    <li><strong>Physics-based Human Motion Generation</strong></li>
-    <li><strong>Neural Representations for Robotics</strong></li>
-    <li><strong>Other topics in Graphics and Vision</strong></li>
+    <li><strong>Insects Animation</strong></li>
+    <li><strong>Human Motion Generation</strong></li>
+    <li><strong>Virtual Reality</strong></li>
+    <li><strong>Crowd Simulation</strong></li>
   </ul>
   <p>If you are interested in exploring research opportunities in our lab—whether as an intern, PhD candidate, visiting PhD, or postdoctoral researcher—please feel free to reach out to me without hesitation. I would be delighted to discuss potential positions with you!</p>
 </section>
@@ -80,6 +80,7 @@ redirect_from:
   </p>
   <ul>
     <li><strong>ACM SIGGRAPH</strong></li>
+    <li><strong>IEEE VR</strong></li>
     <li><strong>ACM Transactions on Graphics (TOG)</strong></li>
     <li><strong>IEEE Transactions on Visualization and Computer Graphics (TVCG)</strong></li>
   </ul>
@@ -96,12 +97,11 @@ redirect_from:
 <section id="Services">
 <h1>Academic and Professional Services</h1>
 <ul>
+  <li>AE for CAVW (Since from 2025).</li>
   <li>Reviewer for journals including TVCG, TMM, VC, CAVW, and CG.</li>
-  <li>Reviewer for academic conferences such as SIGGRAPH Asia, Eurographics, SCA, and CGI.</li>
-  <li>Program Committee Member for the CGI2024/2025 academic conference.</li>
-  <li>Member of the Virtual Reality Special Committee of the China Society of Image and Graphics.</li>
-  <li>Expert in the Jiangxi Province Forensic Appraisal Expert Database.</li>
-  <li>Chairperson of the Audio-Visual Materials Appraisal Special Committee of the Jiangxi Province Forensic Appraisal Association.</li>
+  <li>Reviewer for academic conferences such as SIGRAPH, SIGGRAPH Asia, CVPR, Eurographics, SCA, and CGI.</li>
+  <li>Program Committee Member for the CGI2024/2025/2026 academic conference.</li>
+  
 </ul>
 </section>
 
